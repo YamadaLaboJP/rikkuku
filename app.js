@@ -2,11 +2,11 @@
   const TOTAL_QUESTIONS = 25;
   const POINTS_PER_CORRECT = 4; // 25問 × 4点 = 100点満点
   // sw.js / version.json / sw-register.js の LOCAL_VERSION と揃える
-  const APP_VERSION = "1.0.8";
+  const APP_VERSION = "1.0.9";
   const STORAGE_KEY = "rikkuku-scores";
   const AUTO_ENTER_KEY = "rikkuku-auto-enter";
   const HISTORY_WEEKS = 4;
-  const TIME_LIMIT_SEC = 10; // 1問あたりの制限時間（秒）
+  const TIME_LIMIT_SEC = 15; // 1問あたりの制限時間（秒）
   const WEEKDAY_LABELS = ["日", "月", "火", "水", "木", "金", "土"];
 
   const screens = {
@@ -91,7 +91,6 @@
     const ms = Math.max(0, remainingMs);
     const sec = Math.ceil(ms / 1000);
     els.timerNum.textContent = String(sec);
-    els.timer.classList.toggle("is-hurry", sec <= 3);
   }
 
   function startTimer() {

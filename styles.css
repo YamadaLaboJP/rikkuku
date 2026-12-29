@@ -390,10 +390,6 @@ body {
   margin-left: 0.25rem;
 }
 
-.timer.is-hurry {
-  color: var(--coral-deep);
-}
-
 .question {
   margin: 0;
   display: flex;
